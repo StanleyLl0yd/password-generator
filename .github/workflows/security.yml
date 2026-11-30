@@ -46,7 +46,7 @@ jobs:
         run: ./gradlew assembleDebug --stacktrace
 
       - name: Run Qodana
-        uses: JetBrains/qodana-action@10be11607eb323a180e2b76b26c9c5cdceac3e77 # v2026.2.1
+        uses: JetBrains/qodana-action@aa698739cd4b8204ad53291bea7e16cd75da3c9f # v2026.3.1
         with:
           args: --within-docker false --print-problems
           pr-mode: false
